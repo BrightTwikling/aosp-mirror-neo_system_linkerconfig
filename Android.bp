@@ -147,6 +147,7 @@ cc_binary {
         // /data/asan is not ready. So linkerconfig can't run with ASAN.
         address: false,
     },
+    recovery_available: true,
 }
 
 cc_test_host {
